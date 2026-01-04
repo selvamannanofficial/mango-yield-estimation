@@ -1,0 +1,85 @@
+/* Background and Layout */
+.home-container {
+  background: linear-gradient(135deg, #ffcc00, #ff6600);
+  padding: 50px 0;
+}
+
+.section-title {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 2rem;
+  color: #2d2d2d;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+section {
+  scroll-margin-top: 80px; /* Prevent overlap with navbar */
+}
+
+section:nth-child(even) {
+  background-color: #fff7e6;
+}
+
+/* Description Text */
+.home-description {
+  font-size: 1.25rem;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.home-button,
+.btn-primary,
+.btn-success,
+.btn-danger {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+  background-color: #e65100;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.btn-success:hover {
+  background-color: #2e7d32;
+}
+
+.btn-danger:hover {
+  background-color: #b71c1c;
+}
+
+/* Footer */
+.footer {
+  background-color: #212529;
+  padding-top: 20px;
+}
+
+.footer h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+/* Navbar */
+.navbar-light .nav-link {
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar-light .nav-link:hover {
+  color: #ff6600;
+  transition: color 0.2s ease;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}

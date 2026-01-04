@@ -1,0 +1,69 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+mango/
+
+# =========================
+# Node / React
+# =========================
+node_modules/
+
+# =========================
+# Runtime-generated files
+# =========================
+backend/static/uploaded_images/
+backend/static/output_results/
+*.jpg
+*.jpeg
+*.png
+
+# =========================
+# Cache / Build artifacts
+# =========================
+.cache/
+build/
+dist/
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+
+# =========================
+# Temporary / utility files
+# =========================
+dumb.py
+vvv.txt
+
+# =========================
+# Datasets (training only)
+# =========================
+health_dataset/
+my_dataset/
+ripeness_dataset/
+
+# =========================
+# Presentations & Docs
+# =========================
+*.pptx
+*.docx
+
+# =========================
+# Duplicate / unused weights
+# =========================
+weights/
+graphs/
